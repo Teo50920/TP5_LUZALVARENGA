@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Inscripción - Luz Alvarenga</title>
+
+<!-- CORRECTO -->
+<link rel="stylesheet" href="../statics/styles.css">
+
+</head>
+<body class="page">
+
+<main class="container">
+<h1 class="form-title">SIGN UP</h1>
+
+<!-- CORRECTO -->
+<img src="../statics/images/pngwing.com (3).png" alt="Inscripción" class="hero">
+
+<form id="formInscripcion" class="formulario">
+
+<label for="first_name">First Name</label>
+<input id="first_name" name="first_name" type="text" placeholder="Tu nombre" required>
+
+<label for="last_name">Last Name</label>
+<input id="last_name" name="last_name" type="text" placeholder="Tu apellido" required>
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+
+<fieldset class="course-fieldset">
+<legend>Course</legend>
+<label><input type="radio" name="course" value="Python" required> Python</label>
+<label><input type="radio" name="course" value="Java"> Java</label>
+<label><input type="radio" name="course" value="SQL"> SQL</label>
+<label><input type="radio" name="course" value="CSS"> CSS</label>
+</fieldset>
+
+<button type="submit" class="btn gradient">SIGN UP</button>
+</form>
+
+<div class="volver">
+<a href="../index.html" class="btn ghost">Volver al inicio</a>
+</div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- CORRECTO -->
+<script src="../js/inscripcion.js"></script>
+
+</body>
+</html>

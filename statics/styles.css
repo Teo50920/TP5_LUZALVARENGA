@@ -1,0 +1,131 @@
+/* FUENTE */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root{
+  --bg-1: linear-gradient(135deg,#f3f7ff,#eef3fb);
+  --card: #ffffff;
+  --text: #12202b;
+  --muted: #596a78;
+  --accent: #3a7bfd;
+  --accent-2: #5cc0ff;
+  --glass: rgba(255,255,255,0.6);
+}
+
+[data-theme="dark"]{
+  --bg-1: linear-gradient(135deg,#0f1724,#0b1120);
+  --card: rgba(10,14,22,0.7);
+  --text: #e6eef8;
+  --muted: #b8c6d6;
+  --accent: #6ba6ff;
+  --accent-2: #2fa8ff;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+  min-height:100vh;
+  margin:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px;
+  background:var(--bg-1);
+  color:var(--text);
+  transition:background .3s ease,color .3s ease;
+}
+
+/* TOPBAR */
+.topbar{
+  position:fixed;
+  top:18px;
+  left:50%;
+  transform:translateX(-50%);
+  width:calc(100% - 60px);
+  max-width:980px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:50;
+}
+
+.logo-wrap{display:flex;align-items:center;gap:12px;}
+.logo{width:56px;height:56px;border-radius:12px;object-fit:cover;box-shadow:0 8px 20px rgba(0,0,0,0.08);}
+.brand h1{font-size:18px;margin:0;}
+.brand .subtitle{font-size:12px;color:var(--muted);margin-top:2px;}
+
+/* THEME BUTTON */
+.icon-btn{
+  background:transparent;border:0;padding:8px;border-radius:10px;cursor:pointer;font-size:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+  width:100%;
+  max-width:520px;
+  padding:34px;
+  border-radius:18px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 50px rgba(12,30,60,0.12);
+  transform:translateY(60px);
+  animation:entrance .7s ease forwards;
+}
+
+@keyframes entrance{
+  to{transform:translateY(0);}
+}
+
+/* TITULOS */
+h1.form-title{font-size:20px;text-align:center;margin:0 0 14px 0;}
+h2{font-size:22px;margin:6px 0 8px 0;}
+.lead{color:var(--muted);margin-bottom:18px}
+
+/* IMAGEN HERO */
+.hero{width:100%;height:auto;border-radius:12px;margin-bottom:18px;box-shadow:0 12px 30px rgba(18,36,68,0.06);}
+
+/* WELCOME BOX */
+.welcome-box{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(0,0,0,0.04);margin-bottom:14px}
+#welcomeMsg{margin:0 0 8px 0}
+.name-row{display:flex;gap:8px}
+.name-row input{flex:1;padding:10px;border-radius:10px;border:1px solid #dbe7ff}
+.name-row input:focus{outline:none;box-shadow:0 6px 18px rgba(58,123,253,0.12)}
+.small{padding:10px 12px;font-size:14px;border-radius:10px}
+
+/* FORM STYLES */
+.formulario{margin-top:10px}
+.formulario label{display:block;margin:12px 0 6px;font-weight:600;}
+.formulario input[type="text"],
+.formulario input[type="email"]{
+  width:100%;padding:12px;border-radius:10px;border:1px solid rgba(9,20,38,0.06);
+  transition:box-shadow .18s ease,border-color .18s ease;
+}
+.formulario input:focus{box-shadow:0 8px 26px rgba(58,123,253,0.12);border-color:var(--accent)}
+
+/* RADIO / FIELDSET */
+.course-fieldset{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.course-fieldset label{background:var(--glass);padding:8px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.03);cursor:pointer;font-size:14px}
+
+/* PREGUNTAS */
+.pregunta{margin-top:14px;padding:10px;border-radius:10px;background:transparent}
+.pregunta p{margin:0 0 8px;font-weight:600}
+
+/* BOTONES */
+.btn{
+  display:inline-block;padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:700;
+  color:white;background:var(--accent);box-shadow:0 12px 30px rgba(58,123,253,0.18);
+  transition:transform .16s ease,box-shadow .16s ease;
+}
+.btn:hover{transform:translateY(-4px);box-shadow:0 20px 34px rgba(58,123,253,0.25)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(0,0,0,0.06);box-shadow:none}
+.btn.gradient{background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+
+/* FOOTER */
+.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+
+/* RESPONSIVE */
+@media (max-width:520px){
+  .topbar{display:none}
+  .container{padding:20px;border-radius:14px}
+}

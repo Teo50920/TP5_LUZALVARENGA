@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Formularios - Luz Alvarenga</title>
+  <link rel="stylesheet" href="statics/styles.css">
+</head>
+<body class="page">
+
+  <header class="topbar">
+    <div class="logo-wrap">
+      <!-- logo: usa la imagen local como fallback -->
+      <img src="statics/images/pngwing.com.png" alt="Logo Luz" class="logo"
+           onerror="this.src='/mnt/data/e2daf5ca-6469-4971-a21d-037d9b9d8f40.png'">
+      <div class="brand">
+        <h1>ProForm • Luz Alvarenga</h1>
+        <p class="subtitle">Inscripciones y exámenes — elegante y simple</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Bienvenido/a</h2>
+      <p class="lead">Completa tu registro o realiza el examen en línea. Diseño moderno, seguro y rápido.</p>
+
+      <div class="welcome-box">
+        <h3 id="welcomeMsg">Hola — ingresa tu nombre</h3>
+        <div class="name-row">
+          <input id="nombreInput" type="text" placeholder="Nombre y Apellido">
+          <button id="btnGuardar" class="btn small">Guardar</button>
+        </div>
+        <p class="note">Tu nombre se mostrará en los formularios y se recordará localmente.</p>
+      </div>
+
+      <div class="main-actions">
+        <a href="templates/inscripcion.html" class="btn">Ir a Inscripciones</a>
+        <a href="templates/examen.html" class="btn ghost">Ir a Exámenes</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Proyecto hecho por <strong>Luz Alvarenga</strong> — TP5</p>
+    </footer>
+  </main>
+
+<script src="js/script_bienvenida.js"></script>
+</body>
+</html>
